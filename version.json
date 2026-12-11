@@ -1,7 +1,7 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 3,
+  "versionName": "1.3",
   "minVersionCode": 1,
   "apkUrl": "https://github.com/AlbertoSUMMY/summy-releases/releases/latest/download/summy.apk",
-  "notas": "Primera versión."
+  "notas": "Tercera versión."
 }
